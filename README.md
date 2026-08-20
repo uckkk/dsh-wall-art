@@ -1,0 +1,11 @@
+# dsh-wall-art · 挂画摆放
+
+## 工具
+
+- `wall_art`：挂画摆放：按参数返回家居软装搭配方案。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-wall-art
+```
